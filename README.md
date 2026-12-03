@@ -4,6 +4,36 @@ Fünf Stufen der OpenAmer-Max-Familie, **nach Parameterzahl benannt**, nicht nac
 Marketing. Jede Stufe ist trainiert, gegen denselben eingefrorenen Prüfstand
 gemessen (45 Fälle) und über vier Kanäle verfügbar.
 
+## Agent und Modell sind zwei Dinge — und erst zusammen vollständig
+
+> **Das Modell ist ein Teil – mit dem OpenAmer Agent wird es vollständig: ein
+> Alleskönner, der jede Sprache versteht.**
+
+| | |
+|---|---|
+| **Diese Gewichte** | Was in den Gewichten sicher sitzt. Jede Stufe hat ihre eigene Sprachliste in der Modellkarte auf HuggingFace. |
+| **OpenAmer Agent** | **Jede Sprache.** Er erkennt die Sprache des Nutzers, wählt Werkzeuge, übersetzt bei Bedarf und antwortet in der Sprache der Frage. |
+
+Das gilt für **jedes** KI-Modell, nicht nur für unsere: ein Modell allein ist ein Teil,
+der OpenAmer Agent ist der Alleskönner im Paket. Wer nur die Gewichte startet, bekommt
+ein Modell. Wer den Agent installiert, bekommt den Assistenten.
+
+## Sprachen
+
+Die Posts und die Website wachsen **jede Woche um zwei Sprachen** (Fahrplan bis 56 Sprachen).
+Der Agent kann jede Sprache; die Sprachlisten der Modellkarten beschreiben dagegen nur die
+Gewichte. Beides ist nicht dasselbe und wird hier auch nicht vermischt.
+
+## Stand der Entwicklung (Ultra)
+
+Die nächste Ultra-Generation läuft in Etappen auf kostenloser Hardware (2× Tesla T4 bei
+Kaggle). Etappe 1 ist **lokal** fertig: 348 Schritte, 1 Epoche, 325 Minuten, danach
+**45/45 im 45-Fälle-Prüfstand** und ein 18,49 GB großes Q4_K_M (4,85 Bit pro Gewicht).
+
+**Veröffentlicht ist sie nicht** — und das steht hier, damit niemand sie sucht: Etappe 2
+und 3 fehlen noch, und erst wenn der Frischtest mit nie trainierten Fragen keine
+Faktenlücke mehr zeigt, wird sie veröffentlicht. Ein Prüfstand allein ist kein Beweis.
+
 | Stufe | Parameter | Größe | Prüfstand v2 | Bezug |
 |---|---|---|---|---|
 | **Watch** | ≤ 1B (0,60B) | 639 MB Q8_0 | **45/45 (100,0 %)** | [HF](https://huggingface.co/openamer-max/openamer-max-watch) · [Release watch-v2](https://github.com/openamer-max/models/releases/tag/watch-v1) · [Ollama](https://ollama.com/amersacirovic/openamer-max-watch) |
