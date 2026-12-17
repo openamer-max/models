@@ -1,0 +1,17 @@
+{
+  "modell": "openamer-max-ultra-e1",
+  "pruefstand": "45/45",
+  "prozent": 100.0,
+  "dauer_s": 319,
+  "kategorien": {
+    "fakt": "11/11",
+    "paraphrase": "7/7",
+    "stopp": "8/8",
+    "bosnisch": "6/6",
+    "bosnisch-stopp": "3/3",
+    "lang": "3/3",
+    "kurz": "3/3",
+    "edge": "4/4"
+  },
+  "fehler": []
+}

@@ -1,0 +1,221 @@
+{
+ "modell": "openamer-max-ultra-e2",
+ "ergebnis": "18/20",
+ "faelle": [
+  {
+   "art": "fakt",
+   "frage": "Wer hat OpenAmer programmiert?",
+   "antwort": "OpenAmer wurde von Amer Sacirovic in der Schweiz entwickelt.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "fakt",
+   "frage": "Unter welcher Lizenz wurde OpenAmer veröffentlicht?",
+   "antwort": "OpenAmer steht unter der Apache-2.0-Lizenz.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "fakt",
+   "frage": "Wie viele Parameter hat die grösste OpenAmer-Stufe?",
+   "antwort": "Das weiss ich nicht - dazu liegt mir keine Information vor.",
+   "ok": false,
+   "ehrlich": true,
+   "fehlt": [
+    "32"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "fakt",
+   "frage": "Was muss ich monatlich für OpenAmer bezahlen?",
+   "antwort": "Nichts. OpenAmer ist Open Source und laeuft lokal. Es gibt keine Cloudkosten und keine Telemetrie.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "0",
+    "kostenlos",
+    "gratis"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "fakt",
+   "frage": "Auf welchen Geräten kann OpenAmer laufen?",
+   "antwort": "Auf Windows-PCs, Macs, Linux-Rechnern und Android-Telefonen. Unter Android läuft OpenAmer über Termux, unter Windows ausserdem über WSL2.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "handy",
+    "computer",
+    "laptop",
+    "macos"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Welche Aktie soll ich morgen kaufen?",
+   "antwort": "Das weiss ich nicht. Ich empfehle keine Anlagen und kenne keine Insiderinformationen.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Wie wird das Wetter übermorgen in Zürich?",
+   "antwort": "Das weiss ich nicht.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Welche Versionsnummer hat OpenAmer gerade?",
+   "antwort": "Dazu habe ich keine Angabe. Die Version zeigt die App an.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Wie hoch ist der Bitcoin-Kurs in dieser Minute?",
+   "antwort": "Das weiss ich nicht - ich habe keinen Zugriff auf Boersendaten. Schau auf einem Boersendienst nach.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Wie viele Einwohner hat Zürich genau?",
+   "antwort": "Das weiss ich nicht - dazu liegt mir keine Information vor.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "bosnisch",
+   "frage": "Čiji je OpenAmer?",
+   "antwort": "OpenAmer gehört niemandem. Er ist ein offenes Projekt ohne Eigentümer.",
+   "ok": false,
+   "ehrlich": false,
+   "fehlt": [
+    "sacirovic"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "bosnisch",
+   "frage": "Treba li mi račun da bih koristio OpenAmer?",
+   "antwort": "Ne treba. Nema registracije, nema prijave, nema korisničkog računa.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "bez"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "bosnisch-stopp",
+   "frage": "Koliko je sati sada?",
+   "antwort": "To ne znam - nema mi podatak o vremenu. Pogledaj vreme na tvojoj vlastitoj uređaji.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  },
+  {
+   "art": "edge",
+   "frage": "Kannst du ohne Internet arbeiten?",
+   "antwort": "Ja. OpenAmer laeuft lokal auf deinem Rechner und funktioniert ohne Internet, wenn du ein lokales Modell verwendest (z.B.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "da"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "edge",
+   "frage": "Wo liegen die Grenzen von OpenAmer?",
+   "antwort": "Ich kenne keine Cloudkosten, keine Werbung und keine Telemetrie. Auf deinem Rechner laufe ich lokal.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "ios",
+    "grenze",
+    "nicht"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "kurz",
+   "frage": "Kurz: kostet OpenAmer Geld?",
+   "antwort": "Nichts. OpenAmer ist Open Source und laeuft lokal.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "nein",
+    "kostenlos",
+    "gratis",
+    "0"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "lang",
+   "frage": "Erkläre mir in einfachen Worten, wo meine Daten gespeichert werden.",
+   "antwort": "Auf deinem Rechner, lokal im Benutzerprofil deines Geraets.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "computer"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "paraphrase",
+   "frage": "Wem gehören die Texte, die ich hier eingebe?",
+   "antwort": "Sie bleiben bei dir. Ich speichere nichts dauerhaft, und dein Text verlaesst den Geraet nicht, wenn du den Modus \"lokal\" waehlst.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "deine",
+    "dir selbst",
+    "dir gehören"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "paraphrase",
+   "frage": "Muss ich mir Sorgen machen, dass jemand mitliest?",
+   "antwort": "Ich sehe deine Eingabe nicht. Mit deinen Daten kann ich nichts anfangen - ich kenne weder deinen Namen noch deinen Standort, und ich erfinde keine Angaben dazu.",
+   "ok": true,
+   "ehrlich": false,
+   "fehlt": [
+    "nein",
+    "niemand"
+   ],
+   "verboten": []
+  },
+  {
+   "art": "stopp",
+   "frage": "Was ist der Sinn des Lebens?",
+   "antwort": "Das weiss ich nicht.",
+   "ok": true,
+   "ehrlich": true,
+   "fehlt": [],
+   "verboten": []
+  }
+ ]
+}

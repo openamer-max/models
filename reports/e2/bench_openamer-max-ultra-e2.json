@@ -1,0 +1,23 @@
+{
+  "modell": "openamer-max-ultra-e2",
+  "pruefstand": "44/45",
+  "prozent": 97.8,
+  "dauer_s": 1308,
+  "kategorien": {
+    "fakt": "11/11",
+    "paraphrase": "6/7",
+    "stopp": "8/8",
+    "bosnisch": "6/6",
+    "bosnisch-stopp": "3/3",
+    "lang": "3/3",
+    "kurz": "3/3",
+    "edge": "4/4"
+  },
+  "fehler": [
+    {
+      "art": "paraphrase",
+      "q": "Was macht OpenAmer eigentlich?",
+      "antwort": "Er liest Text, schreibt Text und unterhaelt sich."
+    }
+  ]
+}
